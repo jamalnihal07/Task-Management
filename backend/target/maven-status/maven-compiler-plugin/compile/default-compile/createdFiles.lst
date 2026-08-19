@@ -1,0 +1,13 @@
+com\example\taskmanagement\TaskManagementApplication.class
+com\example\taskmanagement\common\GlobalExceptionHandler.class
+com\example\taskmanagement\task\TaskRepository.class
+com\example\taskmanagement\task\TaskController.class
+com\example\taskmanagement\task\TaskStatus.class
+com\example\taskmanagement\task\TaskApiHealthController.class
+com\example\taskmanagement\task\TaskService.class
+com\example\taskmanagement\task\Priority.class
+com\example\taskmanagement\task\Task.class
+com\example\taskmanagement\task\TaskNotFoundException.class
+com\example\taskmanagement\task\TaskRequest.class
+com\example\taskmanagement\task\TaskResponse.class
+com\example\taskmanagement\common\ApiError.class

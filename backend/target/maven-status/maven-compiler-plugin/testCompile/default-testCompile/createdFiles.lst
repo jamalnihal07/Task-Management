@@ -1,0 +1,8 @@
+com\example\taskmanagement\task\TaskServiceTest.class
+com\example\taskmanagement\common\GlobalExceptionHandlerTest.class
+com\example\taskmanagement\task\TaskTest.class
+com\example\taskmanagement\TaskManagementApplicationTests.class
+com\example\taskmanagement\task\TaskControllerTest.class
+com\example\taskmanagement\common\GlobalExceptionHandlerTest$1.class
+com\example\taskmanagement\common\GlobalExceptionHandlerTest$ResponseEntityWithBody.class
+com\example\taskmanagement\task\TaskRequestValidationTest.class
